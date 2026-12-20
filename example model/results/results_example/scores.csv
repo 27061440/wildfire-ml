@@ -1,0 +1,25 @@
+split,response,version,rows,fires,loss,typical_error,within_2x,within_3x,bias
+2022-23 (fitted on),all,1 plain FBP,285499,315,1.561,5.268,0.227,0.3467,0.5473
+2022-23 (fitted on),Monitor,1 plain FBP,20897,95,1.612,5.183,0.2334,0.3513,0.8336
+2022-23 (fitted on),Modified/Full,1 plain FBP,264602,220,1.539,5.296,0.2243,0.3447,0.4564
+2022-23 (fitted on),all,2 one α,285499,315,1.449,4.376,0.2546,0.3906,1.201
+2022-23 (fitted on),Monitor,2 one α,20897,95,1.598,4.565,0.2489,0.3763,1.83
+2022-23 (fitted on),Modified/Full,2 one α,264602,220,1.385,4.25,0.2571,0.3967,1.002
+2022-23 (fitted on),all,3 α by fuel type,285499,315,1.241,3.804,0.2791,0.4243,1.166
+2022-23 (fitted on),Monitor,3 α by fuel type,20897,95,1.351,4.298,0.2665,0.4036,1.45
+2022-23 (fitted on),Modified/Full,3 α by fuel type,264602,220,1.194,3.686,0.2845,0.4332,1.062
+2022-23 (fitted on),all,4 α network,285499,315,0.817,2.689,0.3656,0.5413,1.019
+2022-23 (fitted on),Monitor,4 α network,20897,95,0.8841,2.831,0.3491,0.52,1.05
+2022-23 (fitted on),Modified/Full,4 α network,264602,220,0.7881,2.631,0.3727,0.5504,1.005
+2024 (not fitted),all,1 plain FBP,26686,123,1.525,4.84,0.2416,0.3688,0.4938
+2024 (not fitted),Monitor,1 plain FBP,5802,18,1.909,4.107,0.2545,0.4058,2.107
+2024 (not fitted),Modified/Full,1 plain FBP,20884,105,1.459,4.947,0.2394,0.3624,0.3851
+2024 (not fitted),all,2 one α,26686,123,1.359,3.911,0.2783,0.4188,1.084
+2024 (not fitted),Monitor,2 one α,5802,18,2.022,4.032,0.3016,0.4398,4.626
+2024 (not fitted),Modified/Full,2 one α,20884,105,1.245,3.872,0.2743,0.4152,0.8453
+2024 (not fitted),all,3 α by fuel type,26686,123,1.304,3.844,0.277,0.4226,0.9534
+2024 (not fitted),Monitor,3 α by fuel type,5802,18,1.793,3.909,0.2584,0.4178,3.657
+2024 (not fitted),Modified/Full,3 α by fuel type,20884,105,1.22,3.813,0.2802,0.4234,0.7572
+2024 (not fitted),all,4 α network,26686,123,0.8446,2.758,0.3595,0.5344,1.315
+2024 (not fitted),Monitor,4 α network,5802,18,1.25,3.307,0.3238,0.464,2.652
+2024 (not fitted),Modified/Full,4 α network,20884,105,0.775,2.688,0.3657,0.5464,1.166

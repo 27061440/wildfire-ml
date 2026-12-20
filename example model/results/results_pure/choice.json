@@ -1,0 +1,71 @@
+{
+  "chosen": {
+    "kind": "network",
+    "inputs": "conditions",
+    "hidden": 16,
+    "wd": 0.001,
+    "lr": 0.003,
+    "max_steps": 3000,
+    "eval_every": 50,
+    "patience": 8,
+    "seed": 0
+  },
+  "train_years": [
+    2022,
+    2023
+  ],
+  "monitor_only": false,
+  "max_rows": 1000,
+  "n_fires": 315,
+  "folds": 5,
+  "table": [
+    {
+      "config": "conditions+codes_h16_wd0.001",
+      "loss": 0.6331109166,
+      "se": 0.0114609098,
+      "steps": 300.0,
+      "best": true,
+      "chosen": false
+    },
+    {
+      "config": "conditions+codes_h16_wd0.01",
+      "loss": 0.6405378222,
+      "se": 0.0116485529,
+      "steps": 700.0,
+      "best": false,
+      "chosen": false
+    },
+    {
+      "config": "conditions+codes_h32_wd0.001",
+      "loss": 0.6341097713,
+      "se": 0.0111689803,
+      "steps": 150.0,
+      "best": false,
+      "chosen": false
+    },
+    {
+      "config": "conditions_h16_wd0.001",
+      "loss": 0.6393101573,
+      "se": 0.0143737087,
+      "steps": 450.0,
+      "best": false,
+      "chosen": true
+    },
+    {
+      "config": "conditions_h16_wd0.01",
+      "loss": 0.6486231327,
+      "se": 0.0143638963,
+      "steps": 600.0,
+      "best": false,
+      "chosen": false
+    },
+    {
+      "config": "conditions_h32_wd0.001",
+      "loss": 0.6383536339,
+      "se": 0.0133188338,
+      "steps": 600.0,
+      "best": false,
+      "chosen": false
+    }
+  ]
+}

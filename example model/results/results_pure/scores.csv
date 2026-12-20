@@ -1,0 +1,7 @@
+split,response,version,rows,fires,loss,typical_error,within_2x,within_3x,bias
+2022-23 (fitted on),all,pure network,285499,315,0.6083,2.304,0.4256,0.625,0.9367
+2022-23 (fitted on),Monitor,pure network,20897,95,0.6571,2.489,0.3983,0.5948,0.9653
+2022-23 (fitted on),Modified/Full,pure network,264602,220,0.5872,2.242,0.4374,0.638,0.9246
+2024 (not fitted),all,pure network,26686,123,0.5654,2.257,0.4367,0.6505,1.121
+2024 (not fitted),Monitor,pure network,5802,18,0.6428,2.643,0.3795,0.5987,1.602
+2024 (not fitted),Modified/Full,pure network,20884,105,0.5521,2.205,0.4465,0.6594,1.054

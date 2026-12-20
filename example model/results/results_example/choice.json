@@ -1,0 +1,87 @@
+{
+  "chosen": {
+    "kind": "network",
+    "inputs": "local+fbp",
+    "hidden": 16,
+    "wd": 0.001,
+    "lr": 0.003,
+    "max_steps": 3000,
+    "eval_every": 50,
+    "patience": 8,
+    "seed": 0
+  },
+  "train_years": [
+    2022,
+    2023
+  ],
+  "monitor_only": false,
+  "max_rows": 1000,
+  "n_fires": 315,
+  "folds": 5,
+  "table": [
+    {
+      "config": "fuel",
+      "loss": 1.2520535946,
+      "se": 0.0410356792,
+      "steps": 100.0,
+      "best": false,
+      "chosen": false
+    },
+    {
+      "config": "global",
+      "loss": 1.4501316071,
+      "se": 0.0549645551,
+      "steps": 50.0,
+      "best": false,
+      "chosen": false
+    },
+    {
+      "config": "local+fbp_h16_wd0.001",
+      "loss": 0.8648619771,
+      "se": 0.0124528738,
+      "steps": 750.0,
+      "best": false,
+      "chosen": true
+    },
+    {
+      "config": "local+fbp_h16_wd0.01",
+      "loss": 0.8865567684,
+      "se": 0.0130634103,
+      "steps": 1400.0,
+      "best": false,
+      "chosen": false
+    },
+    {
+      "config": "local+fbp_h32_wd0.001",
+      "loss": 0.8626346707,
+      "se": 0.01138854,
+      "steps": 750.0,
+      "best": true,
+      "chosen": false
+    },
+    {
+      "config": "local_h16_wd0.001",
+      "loss": 0.9921722293,
+      "se": 0.016208305,
+      "steps": 2300.0,
+      "best": false,
+      "chosen": false
+    },
+    {
+      "config": "local_h16_wd0.01",
+      "loss": 1.0263619661,
+      "se": 0.0128555903,
+      "steps": 3000.0,
+      "best": false,
+      "chosen": false
+    },
+    {
+      "config": "local_h32_wd0.001",
+      "loss": 0.9912585855,
+      "se": 0.0174762183,
+      "steps": 2500.0,
+      "best": false,
+      "chosen": false
+    }
+  ]
+}
