@@ -68,15 +68,6 @@ The four required BC Wildfire Service files are:
 
 ## Usage
 
-> [!NOTE]
-> This repository includes a pretrained neural network. Simulations can be
-> performed without retraining the model once the required input data has
-> been prepared.
-
-> [!TIP]
-> Data preparation and training table generation can be interrupted and
-> resumed. Completed fires are automatically skipped.
-
 ### Step 1 — Download and Prepare Data
 
 Download wildfire records, satellite observations, weather data, and geographic information.
