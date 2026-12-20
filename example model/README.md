@@ -9,4 +9,4 @@ Learns a factor that multiplies the FBP spread rate so it matches the rates seen
 - `make_kaggle.py`: packs the model to train on Kaggle.
 - `results\`: created by the fit. **Empty until you run it**: the model has not been fitted on the full data yet.
 
-It needs the training tables (`python run_fbp.py fwi`, then `python run_fbp.py table`, in the folder above).
+It needs the training tables 
