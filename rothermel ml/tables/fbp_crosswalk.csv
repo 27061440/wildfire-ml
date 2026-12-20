@@ -1,0 +1,13 @@
+fuel_id,fbp_code,description,fuel_model,fuel_model_name,status
+0,C-2,Boreal spruce,TU5,,chosen
+1,C-3,Mature jack or lodgepole pine,TU5,,chosen
+2,C-5,Red and white pine,TL5,,chosen
+3,C-7,Ponderosa pine – Douglas-fir,TL8,,chosen
+4,D-1/2,"Aspen, leafless (D-1) / green (D-2)",TL6,,chosen
+5,M-1/2,"Boreal mixedwood, leafless (M-1) / green (M-2); uses percent conifer",TU2,,chosen
+6,O-1a/b,"Grass, matted (O-1a) / standing (O-1b)",GR2,,chosen
+7,S-1,Jack or lodgepole pine slash,SB2,,chosen
+8,S-2,White spruce – balsam slash,SB1,,chosen
+9,S-3,Coastal cedar – hemlock – Douglas-fir slash,SB3,,chosen
+10,N,Non-fuel,99,NB9,fixed
+11,W,Water,98,NB8,fixed
